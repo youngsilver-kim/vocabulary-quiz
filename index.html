@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eef3f8">
+    <title>주간 단어시험</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <h1 id="title">주간 단어시험</h1>
+
+      <section id="intro" class="panel intro" aria-labelledby="title">
+        <p id="intro-message" role="status">단어장을 불러오는 중입니다.</p>
+        <button id="start" type="button" hidden>시험 시작</button>
+      </section>
+
+      <section id="quiz" class="panel" aria-label="시험 문제" hidden>
+        <div class="progress">
+          <label for="progress-bar">진행 상황</label>
+          <span id="progress-text"></span>
+          <progress id="progress-bar" value="0" max="1"></progress>
+        </div>
+        <form id="question-form">
+          <h2 id="question" lang="en" tabindex="-1"></h2>
+          <p id="part-of-speech"></p>
+          <fieldset>
+            <legend>알맞은 한국어 뜻을 고르세요.</legend>
+            <div id="choices" class="choices"></div>
+          </fieldset>
+          <div class="question-actions">
+            <button id="submit" type="submit" disabled>다음 문제</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="results" class="panel results" aria-labelledby="result-title" hidden>
+        <h2 id="result-title" tabindex="-1">시험 결과</h2>
+        <p id="score" class="score"></p>
+        <p id="result-message" class="result-message"></p>
+        <table id="review" aria-label="오답 단어장">
+          <thead>
+            <tr>
+              <th scope="col">번호</th>
+              <th scope="col">단어</th>
+              <th scope="col">품사</th>
+              <th scope="col">뜻</th>
+            </tr>
+          </thead>
+          <tbody id="mistakes"></tbody>
+        </table>
+        <div class="result-actions">
+          <button id="save" type="button">결과 이미지 저장</button>
+          <button id="restart" type="button" class="secondary">다시 풀기</button>
+        </div>
+        <p id="save-message" role="status" hidden></p>
+      </section>
+    </main>
+  </body>
+</html>
