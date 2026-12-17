@@ -1,12 +1,7 @@
-# 단어시험
+# 단어시험!! modify 뜻이 뭐였더라?
 
 | 단어 | 품사 | 뜻 |
 | --- | --- | --- |
-| eligibility | n. | 자격; 적격성 |
-| assignment | n. | 과제 |
-| minor | n. | 부전공 |
-| credit | n. | 학점; 공로 |
-| citation | n. | 인용; 인용 표시 |
 | analyze | v. | 분석하다 |
 | assess | v. | 평가하다; 가늠하다 |
 | evaluate | v. | 평가하다 |
